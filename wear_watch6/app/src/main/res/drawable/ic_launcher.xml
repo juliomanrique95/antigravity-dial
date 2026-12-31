@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Deep Antigravity midnight circular background disc (r=54, center 54,54) -->
+    <path android:pathData="M54,0A54,54 0 1,0 54,108A54,54 0 1,0 54,0Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="54"
+                android:centerY="46"
+                android:gradientRadius="62"
+                android:type="radial">
+                <item android:color="#0E1629" android:offset="0.0" />
+                <item android:color="#070B14" android:offset="0.62" />
+                <item android:color="#050811" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Subtle ambient aurora wash: bottom-left indigo/violet -->
+    <path android:pathData="M54,0A54,54 0 1,0 54,108A54,54 0 1,0 54,0Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="22"
+                android:centerY="88"
+                android:gradientRadius="66"
+                android:type="radial">
+                <item android:color="#52A855F7" android:offset="0.0" />
+                <item android:color="#306366F1" android:offset="0.45" />
+                <item android:color="#00070B14" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Subtle ambient aurora wash: top-right cyan -->
+    <path android:pathData="M54,0A54,54 0 1,0 54,108A54,54 0 1,0 54,0Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="84"
+                android:centerY="24"
+                android:gradientRadius="56"
+                android:type="radial">
+                <item android:color="#3B38BDF8" android:offset="0.0" />
+                <item android:color="#186366F1" android:offset="0.50" />
+                <item android:color="#00070B14" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Refined circular rim -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,2.5A51.5,51.5 0 1,0 54,105.5A51.5,51.5 0 1,0 54,2.5Z"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1.8" />
+
+    <!-- Top-right aurora accent arc along rim -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,2.5A51.5,51.5 0 0,1 102.4,36.4"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.2">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="102.4"
+                android:endY="36.4"
+                android:startX="54"
+                android:startY="2.5"
+                android:type="linear">
+                <item android:color="#38BDF8" android:offset="0.0" />
+                <item android:color="#6366F1" android:offset="0.55" />
+                <item android:color="#A855F7" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Core emblem safe zone (r <= 40 from 54,54) -->
+
+    <!-- Soft drop shadow under letter A -->
+    <path
+        android:fillColor="#55312E81"
+        android:fillType="evenOdd"
+        android:pathData="M37.5,31L44.5,31L56,64L48.6,64L45.9,55.8L36.1,55.8L33.4,64L26,64ZM41,40.4L38.1,49.8L43.9,49.8Z" />
+
+    <!-- Stylized geometric letter "A" (x=25..55, y=29..62) -->
+    <path
+        android:fillType="evenOdd"
+        android:pathData="M36.5,29L43.5,29L55,62L47.6,62L44.9,53.8L35.1,53.8L32.4,62L25,62ZM40,38.4L37.1,47.8L42.9,47.8Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="48"
+                android:endY="62"
+                android:startX="32"
+                android:startY="29"
+                android:type="linear">
+                <item android:color="#FFFFFF" android:offset="0.0" />
+                <item android:color="#E2E8F0" android:offset="0.58" />
+                <item android:color="#CBD5E1" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Subtle inner highlight edge on A left leg -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M25.8,61.2L36.9,29.7L43.1,29.7"
+        android:strokeAlpha="0.55"
+        android:strokeColor="#F8FAFC"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="0.9" />
+
+    <!-- Soft ambient glow behind microphone capsule -->
+    <path android:pathData="M68,24A14,17 0 1,0 68,58A14,17 0 1,0 68,24Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="68"
+                android:centerY="40"
+                android:gradientRadius="16"
+                android:type="radial">
+                <item android:color="#406366F1" android:offset="0.0" />
+                <item android:color="#2238BDF8" android:offset="0.55" />
+                <item android:color="#00070B14" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Microphone U-cradle, stem, and stand ("I" base) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M58.5,43A9.5,10 0 0,0 77.5,43"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.9">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="77.5"
+                android:endY="53"
+                android:startX="58.5"
+                android:startY="43"
+                android:type="linear">
+                <item android:color="#E2E8F0" android:offset="0.0" />
+                <item android:color="#C7D2FE" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M68,53L68,59.5M62.5,60.5L73.5,60.5"
+        android:strokeColor="#E2E8F0"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.7" />
+
+    <!-- Microphone capsule ("I" body, x=62..74, y=28..51, r=6) -->
+    <path android:pathData="M68,28A6,6 0 0,1 74,34L74,45A6,6 0 0,1 62,45L62,34A6,6 0 0,1 68,28Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="68"
+                android:endY="51"
+                android:startX="68"
+                android:startY="28"
+                android:type="linear">
+                <item android:color="#38BDF8" android:offset="0.0" />
+                <item android:color="#6366F1" android:offset="0.52" />
+                <item android:color="#A855F7" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Thin specular inner highlight on mic capsule -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M64.2,34.5A3.8,3.8 0 0,1 68,30.7L68.4,30.7"
+        android:strokeAlpha="0.65"
+        android:strokeColor="#F8FAFC"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.2" />
+
+    <!-- 3 dark horizontal grille slots -->
+    <path
+        android:fillAlpha="0.75"
+        android:fillColor="#070B14"
+        android:pathData="M65.6,34.4h4.8a0.7,0.7 0 0,1 0,1.4h-4.8a0.7,0.7 0 0,1 0,-1.4zM65.6,37.8h4.8a0.7,0.7 0 0,1 0,1.4h-4.8a0.7,0.7 0 0,1 0,-1.4zM65.6,41.2h4.8a0.7,0.7 0 0,1 0,1.4h-4.8a0.7,0.7 0 0,1 0,-1.4z" />
+
+    <!-- 4-point AI sparkle at (79, 28), radius 4.5 -->
+    <path android:pathData="M79,23.5L80.2,26.8L83.5,28L80.2,29.2L79,32.5L77.8,29.2L74.5,28L77.8,26.8Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="83.5"
+                android:endY="32.5"
+                android:startX="74.5"
+                android:startY="23.5"
+                android:type="linear">
+                <item android:color="#38BDF8" android:offset="0.0" />
+                <item android:color="#F8FAFC" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Soft drop shadow under mini-keyboard -->
+    <path
+        android:fillColor="#55312E81"
+        android:pathData="M34.8,69.8L75.2,69.8A3.8,3.8 0 0,1 79,73.6L79,81A3.8,3.8 0 0,1 75.2,84.8L34.8,84.8A3.8,3.8 0 0,1 31,81L31,73.6A3.8,3.8 0 0,1 34.8,69.8Z" />
+
+    <!-- Mini-keyboard body (x=30..78, y=68..83, r=3.8) -->
+    <path android:pathData="M33.8,68L74.2,68A3.8,3.8 0 0,1 78,71.8L78,79.2A3.8,3.8 0 0,1 74.2,83L33.8,83A3.8,3.8 0 0,1 30,79.2L30,71.8A3.8,3.8 0 0,1 33.8,68Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="72"
+                android:endY="83"
+                android:startX="36"
+                android:startY="68"
+                android:type="linear">
+                <item android:color="#F8FAFC" android:offset="0.0" />
+                <item android:color="#CBD5E1" android:offset="0.62" />
+                <item android:color="#A5B4FC" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Subtle cyan border on mini-keyboard -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M33.8,68L74.2,68A3.8,3.8 0 0,1 78,71.8L78,79.2A3.8,3.8 0 0,1 74.2,83L33.8,83A3.8,3.8 0 0,1 30,79.2L30,71.8A3.8,3.8 0 0,1 33.8,68Z"
+        android:strokeAlpha="0.30"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="0.9" />
+
+    <!-- Top key row: 6 keys (w=5.4, h=3.0, x=33.8, 40.8, 47.8, 54.8, 61.8, 68.8, y=70.2) -->
+    <path
+        android:fillColor="#0B0F19"
+        android:pathData="M34.6,70.2h3.8a0.8,0.8 0 0,1 0.8,0.8v1.4a0.8,0.8 0 0,1 -0.8,0.8h-3.8a0.8,0.8 0 0,1 -0.8,-0.8v-1.4a0.8,0.8 0 0,1 0.8,-0.8zM41.6,70.2h3.8a0.8,0.8 0 0,1 0.8,0.8v1.4a0.8,0.8 0 0,1 -0.8,0.8h-3.8a0.8,0.8 0 0,1 -0.8,-0.8v-1.4a0.8,0.8 0 0,1 0.8,-0.8zM48.6,70.2h3.8a0.8,0.8 0 0,1 0.8,0.8v1.4a0.8,0.8 0 0,1 -0.8,0.8h-3.8a0.8,0.8 0 0,1 -0.8,-0.8v-1.4a0.8,0.8 0 0,1 0.8,-0.8zM55.6,70.2h3.8a0.8,0.8 0 0,1 0.8,0.8v1.4a0.8,0.8 0 0,1 -0.8,0.8h-3.8a0.8,0.8 0 0,1 -0.8,-0.8v-1.4a0.8,0.8 0 0,1 0.8,-0.8zM62.6,70.2h3.8a0.8,0.8 0 0,1 0.8,0.8v1.4a0.8,0.8 0 0,1 -0.8,0.8h-3.8a0.8,0.8 0 0,1 -0.8,-0.8v-1.4a0.8,0.8 0 0,1 0.8,-0.8zM69.6,70.2h3.8a0.8,0.8 0 0,1 0.8,0.8v1.4a0.8,0.8 0 0,1 -0.8,0.8h-3.8a0.8,0.8 0 0,1 -0.8,-0.8v-1.4a0.8,0.8 0 0,1 0.8,-0.8z" />
+
+    <!-- Middle key row: 6 keys (w=5.4, h=3.0, y=74.3) -->
+    <path
+        android:fillColor="#0B0F19"
+        android:pathData="M34.6,74.3h3.8a0.8,0.8 0 0,1 0.8,0.8v1.4a0.8,0.8 0 0,1 -0.8,0.8h-3.8a0.8,0.8 0 0,1 -0.8,-0.8v-1.4a0.8,0.8 0 0,1 0.8,-0.8zM41.6,74.3h3.8a0.8,0.8 0 0,1 0.8,0.8v1.4a0.8,0.8 0 0,1 -0.8,0.8h-3.8a0.8,0.8 0 0,1 -0.8,-0.8v-1.4a0.8,0.8 0 0,1 0.8,-0.8zM48.6,74.3h3.8a0.8,0.8 0 0,1 0.8,0.8v1.4a0.8,0.8 0 0,1 -0.8,0.8h-3.8a0.8,0.8 0 0,1 -0.8,-0.8v-1.4a0.8,0.8 0 0,1 0.8,-0.8zM55.6,74.3h3.8a0.8,0.8 0 0,1 0.8,0.8v1.4a0.8,0.8 0 0,1 -0.8,0.8h-3.8a0.8,0.8 0 0,1 -0.8,-0.8v-1.4a0.8,0.8 0 0,1 0.8,-0.8zM62.6,74.3h3.8a0.8,0.8 0 0,1 0.8,0.8v1.4a0.8,0.8 0 0,1 -0.8,0.8h-3.8a0.8,0.8 0 0,1 -0.8,-0.8v-1.4a0.8,0.8 0 0,1 0.8,-0.8zM69.6,74.3h3.8a0.8,0.8 0 0,1 0.8,0.8v1.4a0.8,0.8 0 0,1 -0.8,0.8h-3.8a0.8,0.8 0 0,1 -0.8,-0.8v-1.4a0.8,0.8 0 0,1 0.8,-0.8z" />
+
+    <!-- Bottom spacebar (x=37.5..70.5, y=78.4..81.1) -->
+    <path
+        android:fillColor="#0B0F19"
+        android:pathData="M38.5,78.4h31a1.0,1.0 0 0,1 1.0,1.0v0.7a1.0,1.0 0 0,1 -1.0,1.0h-31a1.0,1.0 0 0,1 -1.0,-1.0v-0.7a1.0,1.0 0 0,1 1.0,-1.0z" />
+
+    <!-- Subtle cyan highlight dash centered on spacebar -->
+    <path
+        android:fillAlpha="0.90"
+        android:fillColor="#38BDF8"
+        android:pathData="M48.5,79.45h11a0.35,0.35 0 0,1 0,0.7h-11a0.35,0.35 0 0,1 0,-0.7z" />
+</vector>

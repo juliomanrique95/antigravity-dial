@@ -1,0 +1,531 @@
+{
+  "phase": "v2",
+  "fpc_tab": {
+    "x_min": -7.019,
+    "x_max": 6.205,
+    "y_min": -23.12,
+    "y_max": -22.156,
+    "z_min": -3.8,
+    "z_max": -1.6,
+    "width_x": 13.224
+  },
+  "glass_rim_d_max": 44.77,
+  "buttons": {
+    "PWR": {
+      "axis_angle_deg": 35.0,
+      "shear_angle_deg": 0.0,
+      "protrusion_outside_mm": 1.6,
+      "bore_clearance_radial_mm": 0.25,
+      "lateral_offset_z_mm": 0.0,
+      "center_error_mm": 0.001,
+      "rest_gap_along_axis_mm": 0.15,
+      "switch_dep_at_045_mm": 0.303,
+      "overtravel_stop_mm": 0.55,
+      "retract_travel_no_bp_mm": 3.65,
+      "r_tip_retracted_mm": 23.5,
+      "glass_insertion_clearance_retracted_mm": 1.115,
+      "status": "PASS",
+      "failures": [],
+      "stroke_trace": [
+        {
+          "stroke": 0.0,
+          "effective_stroke": 0.0,
+          "gap_mm": 0.147,
+          "switch_dep_mm": 0.0
+        },
+        {
+          "stroke": 0.05,
+          "effective_stroke": 0.05,
+          "gap_mm": 0.097,
+          "switch_dep_mm": 0.0
+        },
+        {
+          "stroke": 0.1,
+          "effective_stroke": 0.1,
+          "gap_mm": 0.047,
+          "switch_dep_mm": 0.0
+        },
+        {
+          "stroke": 0.15,
+          "effective_stroke": 0.15,
+          "gap_mm": -0.003,
+          "switch_dep_mm": 0.003
+        },
+        {
+          "stroke": 0.2,
+          "effective_stroke": 0.2,
+          "gap_mm": -0.053,
+          "switch_dep_mm": 0.053
+        },
+        {
+          "stroke": 0.25,
+          "effective_stroke": 0.25,
+          "gap_mm": -0.103,
+          "switch_dep_mm": 0.103
+        },
+        {
+          "stroke": 0.3,
+          "effective_stroke": 0.3,
+          "gap_mm": -0.153,
+          "switch_dep_mm": 0.153
+        },
+        {
+          "stroke": 0.35,
+          "effective_stroke": 0.35,
+          "gap_mm": -0.203,
+          "switch_dep_mm": 0.203
+        },
+        {
+          "stroke": 0.4,
+          "effective_stroke": 0.4,
+          "gap_mm": -0.253,
+          "switch_dep_mm": 0.253
+        },
+        {
+          "stroke": 0.45,
+          "effective_stroke": 0.45,
+          "gap_mm": -0.303,
+          "switch_dep_mm": 0.303
+        },
+        {
+          "stroke": 0.5,
+          "effective_stroke": 0.5,
+          "gap_mm": -0.353,
+          "switch_dep_mm": 0.353
+        },
+        {
+          "stroke": 0.55,
+          "effective_stroke": 0.55,
+          "gap_mm": -0.403,
+          "switch_dep_mm": 0.403
+        },
+        {
+          "stroke": 0.6,
+          "effective_stroke": 0.55,
+          "gap_mm": -0.403,
+          "switch_dep_mm": 0.403
+        }
+      ]
+    },
+    "BOOT": {
+      "axis_angle_deg": -35.0,
+      "shear_angle_deg": 0.0,
+      "protrusion_outside_mm": 1.6,
+      "bore_clearance_radial_mm": 0.25,
+      "lateral_offset_z_mm": 0.0,
+      "center_error_mm": 0.001,
+      "rest_gap_along_axis_mm": 0.15,
+      "switch_dep_at_045_mm": 0.305,
+      "overtravel_stop_mm": 0.55,
+      "retract_travel_no_bp_mm": 3.65,
+      "r_tip_retracted_mm": 24.0,
+      "glass_insertion_clearance_retracted_mm": 1.615,
+      "status": "PASS",
+      "failures": [],
+      "stroke_trace": [
+        {
+          "stroke": 0.0,
+          "effective_stroke": 0.0,
+          "gap_mm": 0.145,
+          "switch_dep_mm": 0.0
+        },
+        {
+          "stroke": 0.05,
+          "effective_stroke": 0.05,
+          "gap_mm": 0.095,
+          "switch_dep_mm": 0.0
+        },
+        {
+          "stroke": 0.1,
+          "effective_stroke": 0.1,
+          "gap_mm": 0.045,
+          "switch_dep_mm": 0.0
+        },
+        {
+          "stroke": 0.15,
+          "effective_stroke": 0.15,
+          "gap_mm": -0.005,
+          "switch_dep_mm": 0.005
+        },
+        {
+          "stroke": 0.2,
+          "effective_stroke": 0.2,
+          "gap_mm": -0.055,
+          "switch_dep_mm": 0.055
+        },
+        {
+          "stroke": 0.25,
+          "effective_stroke": 0.25,
+          "gap_mm": -0.105,
+          "switch_dep_mm": 0.105
+        },
+        {
+          "stroke": 0.3,
+          "effective_stroke": 0.3,
+          "gap_mm": -0.155,
+          "switch_dep_mm": 0.155
+        },
+        {
+          "stroke": 0.35,
+          "effective_stroke": 0.35,
+          "gap_mm": -0.205,
+          "switch_dep_mm": 0.205
+        },
+        {
+          "stroke": 0.4,
+          "effective_stroke": 0.4,
+          "gap_mm": -0.255,
+          "switch_dep_mm": 0.255
+        },
+        {
+          "stroke": 0.45,
+          "effective_stroke": 0.45,
+          "gap_mm": -0.305,
+          "switch_dep_mm": 0.305
+        },
+        {
+          "stroke": 0.5,
+          "effective_stroke": 0.5,
+          "gap_mm": -0.355,
+          "switch_dep_mm": 0.355
+        },
+        {
+          "stroke": 0.55,
+          "effective_stroke": 0.55,
+          "gap_mm": -0.405,
+          "switch_dep_mm": 0.405
+        },
+        {
+          "stroke": 0.6,
+          "effective_stroke": 0.55,
+          "gap_mm": -0.405,
+          "switch_dep_mm": 0.405
+        }
+      ]
+    }
+  },
+  "collisions": {
+    "head_watertight": true,
+    "bp_watertight": true,
+    "head_vol_cm3": 42.58,
+    "bp_vol_cm3": 11.29,
+    "solids": {
+      "GLASS_S000": {
+        "total_pts": 1050,
+        "head_inside_pts": 0,
+        "head_max_pen_mm": 0.0,
+        "bp_inside_pts": 0,
+        "bp_max_pen_mm": 0.0,
+        "collision": false
+      },
+      "USBC_S001": {
+        "total_pts": 1050,
+        "head_inside_pts": 0,
+        "head_max_pen_mm": 0.0,
+        "bp_inside_pts": 0,
+        "bp_max_pen_mm": 0.0,
+        "collision": false
+      },
+      "PCB_S002": {
+        "total_pts": 1050,
+        "head_inside_pts": 0,
+        "head_max_pen_mm": 0.0,
+        "bp_inside_pts": 0,
+        "bp_max_pen_mm": 0.0,
+        "collision": false
+      },
+      "PWR_S407": {
+        "total_pts": 1050,
+        "head_inside_pts": 0,
+        "head_max_pen_mm": 0.0,
+        "bp_inside_pts": 0,
+        "bp_max_pen_mm": 0.0,
+        "collision": false
+      },
+      "BOOT_S408": {
+        "total_pts": 1050,
+        "head_inside_pts": 0,
+        "head_max_pen_mm": 0.0,
+        "bp_inside_pts": 0,
+        "bp_max_pen_mm": 0.0,
+        "collision": false
+      },
+      "FPC_LCD_S409": {
+        "total_pts": 1050,
+        "head_inside_pts": 0,
+        "head_max_pen_mm": 0.0,
+        "bp_inside_pts": 0,
+        "bp_max_pen_mm": 0.0,
+        "collision": false
+      },
+      "SPK_S410": {
+        "total_pts": 1050,
+        "head_inside_pts": 0,
+        "head_max_pen_mm": 0.0,
+        "bp_inside_pts": 0,
+        "bp_max_pen_mm": 0.0,
+        "collision": false
+      },
+      "BAT_S415": {
+        "total_pts": 1050,
+        "head_inside_pts": 0,
+        "head_max_pen_mm": 0.0,
+        "bp_inside_pts": 0,
+        "bp_max_pen_mm": 0.0,
+        "collision": false
+      },
+      "HDR_S416": {
+        "total_pts": 1050,
+        "head_inside_pts": 0,
+        "head_max_pen_mm": 0.0,
+        "bp_inside_pts": 0,
+        "bp_max_pen_mm": 0.0,
+        "collision": false
+      },
+      "MIC_S418": {
+        "total_pts": 458,
+        "head_inside_pts": 0,
+        "head_max_pen_mm": 0.0,
+        "bp_inside_pts": 0,
+        "bp_max_pen_mm": 0.0,
+        "collision": false
+      },
+      "LCD_S419": {
+        "total_pts": 1050,
+        "head_inside_pts": 0,
+        "head_max_pen_mm": 0.0,
+        "bp_inside_pts": 0,
+        "bp_max_pen_mm": 0.0,
+        "collision": false
+      }
+    },
+    "cavity_radial_0deg_clr_mm": 0.25,
+    "cavity_radial_45deg_clr_mm": 0.25,
+    "bp_recess_clearance_mm": 0.25
+  },
+  "stability": {
+    "masses_g": {
+      "head_pla": 23.8,
+      "backplate_pla": 6.3,
+      "board": 28.0,
+      "battery_nominal": 45.0,
+      "head_assembly_total": 119.7,
+      "head_assembly_worst": 134.7,
+      "puck_pla": 4.9,
+      "arm_pla": 6.8,
+      "base_pla": 98.4,
+      "stand_total": 254.9
+    },
+    "arm_kinematics": {
+      "p0_yz": [
+        -5.0,
+        22.0
+      ],
+      "p1_yz": [
+        26.79,
+        38.9
+      ],
+      "p2_yz": [
+        -0.72,
+        58.89
+      ],
+      "lateral_offset_mm": 0.0,
+      "has_rosettes": true,
+      "torque_p0_gravity_Nm": 0.0268,
+      "torque_p0_with_5N_Nm": 0.3284
+    },
+    "retention_orientations": {
+      "0° boca arriba": {
+        "f_gravity_z_N": -0.716,
+        "f_gravity_lat_N": 0.0,
+        "disp_with_bp_z_mm": 0.0,
+        "disp_with_bp_lat_max_mm": 0.0,
+        "disp_open_bp_z_mm": 20.0,
+        "note_open_bp": "Con tapa quitada se inserta libremente; al cerrar 3×M2 + 4×M2 queda bloqueada 0.00 mm"
+      },
+      "68° escritorio": {
+        "f_gravity_z_N": -0.268,
+        "f_gravity_lat_N": 0.664,
+        "disp_with_bp_z_mm": 0.0,
+        "disp_with_bp_lat_max_mm": 0.0,
+        "disp_open_bp_z_mm": 20.0,
+        "note_open_bp": "Con tapa quitada se inserta libremente; al cerrar 3×M2 + 4×M2 queda bloqueada 0.00 mm"
+      },
+      "90° vertical": {
+        "f_gravity_z_N": -0.0,
+        "f_gravity_lat_N": 0.716,
+        "disp_with_bp_z_mm": 0.0,
+        "disp_with_bp_lat_max_mm": 0.0,
+        "disp_open_bp_z_mm": 0.0,
+        "note_open_bp": "Con tapa quitada se inserta libremente; al cerrar 3×M2 + 4×M2 queda bloqueada 0.00 mm"
+      },
+      "180° boca abajo": {
+        "f_gravity_z_N": 0.716,
+        "f_gravity_lat_N": 0.0,
+        "disp_with_bp_z_mm": 0.0,
+        "disp_with_bp_lat_max_mm": 0.0,
+        "disp_open_bp_z_mm": 0.0,
+        "note_open_bp": "Con tapa quitada se inserta libremente; al cerrar 3×M2 + 4×M2 queda bloqueada 0.00 mm"
+      }
+    },
+    "detach_test_50N": {
+      "magnet_total_pull_N": 54.0,
+      "case_screws_count": 4,
+      "case_retention_capacity_N": 440.0,
+      "safety_factor": 8.15,
+      "status": "PASS"
+    },
+    "global_stability": {
+      "com_xyz_mm": [
+        0.0,
+        -11.45,
+        41.78
+      ],
+      "screen_center_yz_mm": [
+        -36.6,
+        73.38
+      ],
+      "base_y_rear_mm": 47.63,
+      "base_y_front_mm": -47.63,
+      "com_margin_inside_hex_mm": 36.18,
+      "f_tip_crit_center_N": 4.05,
+      "f_tip_crit_ballast_N": 5.07,
+      "f_tip_crit_top_edge_N": 2.66,
+      "m_restore_Nm": 0.1477,
+      "sf_mag_gravity": 40.9,
+      "sf_mag_eccentric_5N": 3.44,
+      "stability_curve": [
+        {
+          "f_touch_n": 0.0,
+          "m_tip_nm": 0.0,
+          "m_restore_nm": 0.1477,
+          "m_restore_ballast_nm": 0.1851,
+          "stable_no_ballast": true,
+          "stable_with_ballast": true
+        },
+        {
+          "f_touch_n": 0.5,
+          "m_tip_nm": 0.0182,
+          "m_restore_nm": 0.1477,
+          "m_restore_ballast_nm": 0.1851,
+          "stable_no_ballast": true,
+          "stable_with_ballast": true
+        },
+        {
+          "f_touch_n": 1.0,
+          "m_tip_nm": 0.0365,
+          "m_restore_nm": 0.1477,
+          "m_restore_ballast_nm": 0.1851,
+          "stable_no_ballast": true,
+          "stable_with_ballast": true
+        },
+        {
+          "f_touch_n": 1.5,
+          "m_tip_nm": 0.0547,
+          "m_restore_nm": 0.1477,
+          "m_restore_ballast_nm": 0.1851,
+          "stable_no_ballast": true,
+          "stable_with_ballast": true
+        },
+        {
+          "f_touch_n": 2.0,
+          "m_tip_nm": 0.073,
+          "m_restore_nm": 0.1477,
+          "m_restore_ballast_nm": 0.1851,
+          "stable_no_ballast": true,
+          "stable_with_ballast": true
+        },
+        {
+          "f_touch_n": 2.5,
+          "m_tip_nm": 0.0912,
+          "m_restore_nm": 0.1477,
+          "m_restore_ballast_nm": 0.1851,
+          "stable_no_ballast": true,
+          "stable_with_ballast": true
+        },
+        {
+          "f_touch_n": 3.0,
+          "m_tip_nm": 0.1095,
+          "m_restore_nm": 0.1477,
+          "m_restore_ballast_nm": 0.1851,
+          "stable_no_ballast": true,
+          "stable_with_ballast": true
+        },
+        {
+          "f_touch_n": 3.5,
+          "m_tip_nm": 0.1277,
+          "m_restore_nm": 0.1477,
+          "m_restore_ballast_nm": 0.1851,
+          "stable_no_ballast": true,
+          "stable_with_ballast": true
+        },
+        {
+          "f_touch_n": 4.0,
+          "m_tip_nm": 0.1459,
+          "m_restore_nm": 0.1477,
+          "m_restore_ballast_nm": 0.1851,
+          "stable_no_ballast": true,
+          "stable_with_ballast": true
+        },
+        {
+          "f_touch_n": 4.5,
+          "m_tip_nm": 0.1642,
+          "m_restore_nm": 0.1477,
+          "m_restore_ballast_nm": 0.1851,
+          "stable_no_ballast": false,
+          "stable_with_ballast": true
+        },
+        {
+          "f_touch_n": 5.0,
+          "m_tip_nm": 0.1824,
+          "m_restore_nm": 0.1477,
+          "m_restore_ballast_nm": 0.1851,
+          "stable_no_ballast": false,
+          "stable_with_ballast": true
+        },
+        {
+          "f_touch_n": 5.5,
+          "m_tip_nm": 0.2007,
+          "m_restore_nm": 0.1477,
+          "m_restore_ballast_nm": 0.1851,
+          "stable_no_ballast": false,
+          "stable_with_ballast": false
+        },
+        {
+          "f_touch_n": 6.0,
+          "m_tip_nm": 0.2189,
+          "m_restore_nm": 0.1477,
+          "m_restore_ballast_nm": 0.1851,
+          "stable_no_ballast": false,
+          "stable_with_ballast": false
+        }
+      ],
+      "hex_pts": [
+        [
+          55.0,
+          0.0
+        ],
+        [
+          27.500000000000007,
+          47.63139720814412
+        ],
+        [
+          -27.49999999999999,
+          47.63139720814413
+        ],
+        [
+          -55.0,
+          6.735557395310443e-15
+        ],
+        [
+          -27.500000000000025,
+          -47.631397208144115
+        ],
+        [
+          27.500000000000007,
+          -47.63139720814412
+        ]
+      ]
+    }
+  }
+}

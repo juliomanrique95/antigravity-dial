@@ -1,0 +1,4 @@
+@echo off
+setlocal
+powershell -NoProfile -Command "$p = Get-CimInstance Win32_PnPEntity -Filter \"(DeviceID LIKE '%%VID_303A&PID_0009%%' OR DeviceID LIKE '%%VID_303A&PID_1001%%') AND Name LIKE '%%(COM%%'\" | Select-Object -First 1; if (-not $p -or $p.Name -notmatch '\((COM\d+)\)') { Write-Host 'No se encontro la placa en modo BOOT (COM15/COM16).'; exit 1 }; $com = $matches[1]; Write-Host ('Saliendo de modo BOOT en ' + $com + '...'); cmd /c \"set \"\"PATH=C:\Users\mecan\AppData\Local\Programs\Python\Python311;C:\Users\mecan\AppData\Local\Programs\Python\Python311\Scripts;%PATH%\"\" && set \"\"IDF_TOOLS_PATH=C:\Espressif\tools\"\" && call C:\Espressif\esp-idf\export.bat >nul && python -m esptool --chip esp32s3 -p $com --before no_reset --after watchdog_reset write_mem 0x6000812C 0x0 0x1\""
+pause

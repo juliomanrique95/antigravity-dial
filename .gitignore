@@ -1,0 +1,37 @@
+# Datos privados y configuración local
+pc_bridge/dial_slots.json
+wear_watch6/local.properties
+.env
+*.env
+
+# Python
+pc_bridge/__pycache__/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# ESP-IDF (controlador ESP32-S3 opcional)
+/build/
+/managed_components/
+/result.json
+/sdkconfig.old
+
+# Android / Gradle / IDE
+wear_watch6/.gradle/
+wear_watch6/.kotlin/
+*.iml
+.idea/
+.DS_Store
+Thumbs.db
+
+# Artefactos de compilación Android (excepción: APK debug precompilado para instalación directa)
+wear_watch6/app/build/*
+!wear_watch6/app/build/outputs/
+wear_watch6/app/build/outputs/*
+!wear_watch6/app/build/outputs/apk/
+wear_watch6/app/build/outputs/apk/*
+!wear_watch6/app/build/outputs/apk/debug/
+wear_watch6/app/build/outputs/apk/debug/*
+!wear_watch6/app/build/outputs/apk/debug/app-debug.apk
